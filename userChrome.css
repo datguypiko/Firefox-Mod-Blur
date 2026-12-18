@@ -1532,13 +1532,13 @@ panel {
       }
     }
 
-    @media (-moz-platform: windows) {
+    /* @media (-moz-platform: windows) {
       @media -moz-pref("widget.windows.mica.popups", 1) {
         :root#main-window:not([theme-effective-id="ATBC@EasonWong"]) & {
           --panel-background-color: var(--firefoxcss-main-bg-color) !important;
         }
       }
-    }
+    } */
 
     /*  Target windows 10 with no mica support */
     @media not (-moz-windows-mica-popups) {
@@ -3614,8 +3614,11 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
     panel#full-page-translations-panel,
     panel#permission-popup,
     panel#tab-preview-panel,
-    menupopup#BMB_bookmarksPopup,
     panel#notification-popup
+    /* Bookmarks toolbar button menu */
+    menupopup#BMB_bookmarksPopup,
+    /* Bookmarks toolbar button menu, deeper folders */
+    #BMB_bookmarksPopup menupopup
 /*     Disable as not always triggers blur */
 /*  .bookmark-item .toolbar-menupopup,
     .bookmark-item .toolbar-menupopup menupopup  */ {
