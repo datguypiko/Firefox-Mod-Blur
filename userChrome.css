@@ -3618,10 +3618,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
     /* Bookmarks toolbar button menu */
     menupopup#BMB_bookmarksPopup,
     /* Bookmarks toolbar button menu, deeper folders */
-    #BMB_bookmarksPopup menupopup
-/*     Disable as not always triggers blur */
-/*  .bookmark-item .toolbar-menupopup,
-    .bookmark-item .toolbar-menupopup menupopup  */ {
+    #BMB_bookmarksPopup menupopup{
       appearance: menupopup !important;
       background-color: transparent !important;
       --panel-background-color: light-dark(rgba(255, 255, 255, 0.7), rgba(0, 0, 0, 0.6)) !important;
@@ -3632,6 +3629,19 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
       /* Disables gray area around the menu */
       --panel-box-shadow-margin: 0px !important;
+    }
+
+    /* Bookmark toolbar folder popup blur */
+    @media -moz-pref("mod.bookmarks-folder-popup.blur") {
+      .bookmark-item .toolbar-menupopup,
+      .bookmark-item .toolbar-menupopup menupopup {
+        appearance: menupopup !important;
+        background-color: transparent !important;
+
+        --panel-background-color: light-dark(rgba(255, 255, 255, 0.7),rgba(0, 0, 0, 0.6)) !important;
+
+        --panel-box-shadow-margin: 0px !important;
+      }
     }
 
     /* ------------------------------------------------------------*/
