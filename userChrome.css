@@ -726,7 +726,7 @@ background-color: var(--firefoxcss-item-bg-color) !important;
     box-shadow: var(--firefoxcss-url-box-shadow-color) !important;
     
     @media not -moz-pref("mod.searchbox.focus.outline.enable") {
-      border: 0 !important;|
+      border: 0 !important;
     }
   }
 
