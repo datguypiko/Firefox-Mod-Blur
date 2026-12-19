@@ -3614,7 +3614,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
     panel#full-page-translations-panel,
     panel#permission-popup,
     panel#tab-preview-panel,
-    panel#notification-popup
+    panel#notification-popup,
     /* Bookmarks toolbar button menu */
     menupopup#BMB_bookmarksPopup,
     /* Bookmarks toolbar button menu, deeper folders */
